@@ -29,8 +29,8 @@
     },
     {
       "merchant": "Airbnb",
-      "discount": "-5%*",
-      "offerType": "Remise immédiate",
+      "discount": "Vacances",
+      "offerType": "-5%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -52,8 +52,8 @@
     },
     {
       "merchant": "Alinéa",
-      "discount": "Maison",
-      "offerType": "-7%*",
+      "discount": "-7%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -76,7 +76,7 @@
     },
     {
       "merchant": "Alpiq",
-      "discount": "-4%*",
+      "discount": "-21.5%*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -116,8 +116,8 @@
     },
     {
       "merchant": "Aquaboulevard",
-      "discount": "-18% et -20%*",
-      "offerType": "Bon d'achat",
+      "discount": "Parcs d'attractions",
+      "offerType": "-18% et -20%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -127,7 +127,7 @@
     },
     {
       "merchant": "Aquarium de Paris",
-      "discount": "-15% et -18%*",
+      "discount": "-13 et -18%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -138,8 +138,8 @@
     },
     {
       "merchant": "Aroma-Zone",
-      "discount": "-7%*",
-      "offerType": "Bon d'achat",
+      "discount": "Mode et beauté",
+      "offerType": "-7%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -189,8 +189,19 @@
       ]
     },
     {
+      "merchant": "Ayvens - LLD véhicules neufs",
+      "discount": "The Corner",
+      "offerType": "Avantage The Corner",
+      "link": "https://www.boursobank.com/bon-plan/the-corner",
+      "source": "boursobank",
+      "sources": [
+        "parraineo"
+      ],
+      "domains": []
+    },
+    {
       "merchant": "Ayvens - Véhicules d'occasion",
-      "discount": "-10% ou -1000€*",
+      "discount": "-10% ou -1000€**",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -214,8 +225,8 @@
     },
     {
       "merchant": "Babbel",
-      "discount": "Loisirs",
-      "offerType": "-20% à -30%*",
+      "discount": "-20% à -30%*",
+      "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -228,7 +239,7 @@
     },
     {
       "merchant": "Belambra",
-      "discount": "-6% à -26%*",
+      "discount": "-8% à -26%*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -254,8 +265,8 @@
     },
     {
       "merchant": "BOOHOO MAN",
-      "discount": "Mode et beauté",
-      "offerType": "-8%*",
+      "discount": "-8%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -267,7 +278,7 @@
     },
     {
       "merchant": "Bosch",
-      "discount": "Jusqu'à -25%*",
+      "discount": "Jusqu'à -30%**",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -320,8 +331,8 @@
     },
     {
       "merchant": "Bricorama",
-      "discount": "Maison",
-      "offerType": "-5%*",
+      "discount": "-5%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -333,7 +344,7 @@
     },
     {
       "merchant": "BUT",
-      "discount": "-5%*",
+      "discount": "-7%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -399,8 +410,8 @@
     },
     {
       "merchant": "Campings.com",
-      "discount": "De -8% à -10%*",
-      "offerType": "Remise immédiate",
+      "discount": "Vacances",
+      "offerType": "De -8% à -10%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -412,8 +423,8 @@
     },
     {
       "merchant": "Cap Adrénaline",
-      "discount": "-12%*",
-      "offerType": "Bon d'achat",
+      "discount": "Loisirs",
+      "offerType": "-12%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -493,7 +504,7 @@
     },
     {
       "merchant": "Château de Chantilly",
-      "discount": "-9% et -10%*",
+      "discount": "-10% et -13%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -504,8 +515,8 @@
     },
     {
       "merchant": "Château du Clos Lucé",
-      "discount": "-10% et -15%*",
-      "offerType": "Bon d'achat",
+      "discount": "Parcs d'attractions",
+      "offerType": "-10% et -15%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -527,8 +538,8 @@
     },
     {
       "merchant": "Cité des Sciences",
-      "discount": "-20%*",
-      "offerType": "Bon d'achat",
+      "discount": "Parcs d'attractions",
+      "offerType": "-20%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -538,8 +549,8 @@
     },
     {
       "merchant": "Cité du vin",
-      "discount": "-22% et -43%*",
-      "offerType": "Bon d'achat",
+      "discount": "Parcs d'attractions",
+      "offerType": "-22% et -43%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -549,7 +560,7 @@
     },
     {
       "merchant": "Cobac Parc",
-      "discount": "-8% et -9%*",
+      "discount": "-9%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -571,7 +582,7 @@
     },
     {
       "merchant": "Conforama",
-      "discount": "-5%*",
+      "discount": "-7%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -585,8 +596,8 @@
     },
     {
       "merchant": "Converse",
-      "discount": "Mode et beauté",
-      "offerType": "-6%*",
+      "discount": "-6%*",
+      "offerType": "Cashback",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -653,8 +664,8 @@
     },
     {
       "merchant": "Deezer Famille",
-      "discount": "De -16% à -23%*",
-      "offerType": "Bon d'achat",
+      "discount": "Loisirs",
+      "offerType": "De -16% à -23%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -664,7 +675,7 @@
     },
     {
       "merchant": "Deezer Premium",
-      "discount": "De -21% à -36%*",
+      "discount": "De -22% à -37%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -705,8 +716,8 @@
     },
     {
       "merchant": "Dyson",
-      "discount": "-6%*",
-      "offerType": "Cashback",
+      "discount": "Mode et beauté",
+      "offerType": "-6%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -731,8 +742,8 @@
     },
     {
       "merchant": "Emma",
-      "discount": "-10%*",
-      "offerType": "Cashback",
+      "discount": "Mobilier et décoration",
+      "offerType": "-10%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -753,8 +764,8 @@
     },
     {
       "merchant": "En Voiture Simone",
-      "discount": "Jusqu'à -110€*",
-      "offerType": "Remise immédiate",
+      "discount": "Mobilité",
+      "offerType": "Jusqu'à -110€*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -764,7 +775,7 @@
     },
     {
       "merchant": "EPISOD",
-      "discount": "-31% et -37%*",
+      "discount": "-31% et -33%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -813,7 +824,7 @@
     },
     {
       "merchant": "Etam",
-      "discount": "-10%*",
+      "discount": "-15%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -893,8 +904,8 @@
     },
     {
       "merchant": "Fnac Spectacles",
-      "discount": "-5%*",
-      "offerType": "Bon d'achat",
+      "discount": "Loisirs",
+      "offerType": "-5%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -939,8 +950,8 @@
     },
     {
       "merchant": "Futurness",
-      "discount": "-10%*",
-      "offerType": "Remise immédiate",
+      "discount": "Services et abonnements",
+      "offerType": "-10%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -963,7 +974,7 @@
     },
     {
       "merchant": "Garmin",
-      "discount": "Jusqu'à -30%*",
+      "discount": "Jusqu'à -25%*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -990,8 +1001,8 @@
     },
     {
       "merchant": "Goélia",
-      "discount": "-8% à -40%*",
-      "offerType": "Remise immédiate",
+      "discount": "Vacances",
+      "offerType": "-8% à -40%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1001,8 +1012,8 @@
     },
     {
       "merchant": "GoMoWorld eSIM",
-      "discount": "à partir de 0,99€*",
-      "offerType": "Remise immédiate",
+      "discount": "Vacances",
+      "offerType": "à partir de 0,99€*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1024,19 +1035,8 @@
       ]
     },
     {
-      "merchant": "Grand Aquarium Saint Malo",
-      "discount": "-10% et -13%*",
-      "offerType": "Bon d'achat",
-      "link": "https://www.boursobank.com/bon-plan/the-corner",
-      "source": "boursobank",
-      "sources": [
-        "parraineo"
-      ],
-      "domains": []
-    },
-    {
-      "merchant": "Grévin",
-      "discount": "-7% et -11%*",
+      "merchant": "Grand Aquarium de Saint Malo",
+      "discount": "-7 à -10%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1061,7 +1061,7 @@
     },
     {
       "merchant": "HelloFresh",
-      "discount": "Jusqu'à 100€ offerts + 1 dessert à vie*",
+      "discount": "Jusqu'à -100€*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1074,8 +1074,8 @@
     },
     {
       "merchant": "Homair",
-      "discount": "De -5% à -40%*",
-      "offerType": "Remise immédiate",
+      "discount": "Vacances",
+      "offerType": "De -5% à -40%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1087,7 +1087,7 @@
     },
     {
       "merchant": "Hotels.com",
-      "discount": "-6%*",
+      "discount": "-9%*",
       "offerType": "Cashback",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1101,8 +1101,8 @@
     },
     {
       "merchant": "HP",
-      "discount": "High-Tech",
-      "offerType": "-5% à -30%*",
+      "discount": "-5% à -30%*",
+      "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1156,8 +1156,8 @@
     },
     {
       "merchant": "INTERSPORT",
-      "discount": "-5%*",
-      "offerType": "Bon d'achat",
+      "discount": "Sport & Santé",
+      "offerType": "-5%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1167,8 +1167,8 @@
     },
     {
       "merchant": "IZI by EDF",
-      "discount": "Jusqu'à -700€*",
-      "offerType": "Remise immédiate",
+      "discount": "Services et abonnements",
+      "offerType": "Jusqu'à -700€*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1205,7 +1205,7 @@
     },
     {
       "merchant": "Jardin d'Acclimatation",
-      "discount": "-21%*",
+      "discount": "-22%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1229,11 +1229,12 @@
     },
     {
       "merchant": "Keep Cool",
-      "discount": "The Corner",
-      "offerType": "Avantage The Corner",
+      "discount": "De -35% à -49%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
+        "parraineo",
         "detective-banque"
       ],
       "domains": [
@@ -1241,19 +1242,8 @@
       ]
     },
     {
-      "merchant": "Keep Cool - Neoness",
-      "discount": "De -35% à -47%*",
-      "offerType": "Bon d'achat",
-      "link": "https://www.boursobank.com/bon-plan/the-corner",
-      "source": "boursobank",
-      "sources": [
-        "parraineo"
-      ],
-      "domains": []
-    },
-    {
-      "merchant": "Kinepolis",
-      "discount": "8,99€*",
+      "merchant": "Kinépolis",
+      "discount": "8,95€*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1293,7 +1283,7 @@
     },
     {
       "merchant": "La Cité de l'Espace",
-      "discount": "-7%*",
+      "discount": "-10%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1305,8 +1295,8 @@
     },
     {
       "merchant": "La Grande Récré",
-      "discount": "Enfant",
-      "offerType": "-7%*",
+      "discount": "-7%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1357,8 +1347,8 @@
     },
     {
       "merchant": "Le Slip Français",
-      "discount": "Jusqu'à -25%*",
-      "offerType": "Remise immédiate",
+      "discount": "Mode et beauté",
+      "offerType": "Jusqu'à -25%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1383,8 +1373,8 @@
     },
     {
       "merchant": "lepermislibre - Code",
-      "discount": "Mobilité",
-      "offerType": "4,99€*",
+      "discount": "4,99€*",
+      "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1396,8 +1386,8 @@
     },
     {
       "merchant": "lepermislibre - Code+examen",
-      "discount": "Mobilité",
-      "offerType": "31,99€*",
+      "discount": "31,99€*",
+      "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1409,8 +1399,8 @@
     },
     {
       "merchant": "lepermislibre - Permis",
-      "discount": "Mobilité",
-      "offerType": "-10%*",
+      "discount": "-10%*",
+      "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1435,8 +1425,8 @@
     },
     {
       "merchant": "Les Clubs Forest Hill",
-      "discount": "-30%*",
-      "offerType": "Bon d'achat",
+      "discount": "Sport & Santé",
+      "offerType": "-30%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1457,8 +1447,8 @@
     },
     {
       "merchant": "Ligue 1+",
-      "discount": "-5%*",
-      "offerType": "Bon d'achat",
+      "discount": "Services et abonnements",
+      "offerType": "-5%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1468,7 +1458,7 @@
     },
     {
       "merchant": "Lumigny Safari Reserve",
-      "discount": "-13% et -16%*",
+      "discount": "-10% et -11%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1509,8 +1499,8 @@
     },
     {
       "merchant": "ManoMano",
-      "discount": "-4%*",
-      "offerType": "Cashback",
+      "discount": "Bricolage et jardinage",
+      "offerType": "-4%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1533,8 +1523,8 @@
     },
     {
       "merchant": "Megarama",
-      "discount": "8,60€*",
-      "offerType": "Bon d'achat",
+      "discount": "Cinéma",
+      "offerType": "8,60€*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1543,8 +1533,8 @@
       "domains": []
     },
     {
-      "merchant": "Mer de Sable",
-      "discount": "-23%*",
+      "merchant": "Mer de sable",
+      "discount": "-24%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1620,20 +1610,32 @@
       ]
     },
     {
-      "merchant": "Musée Grévin",
+      "merchant": "Motoblouz",
       "discount": "The Corner",
       "offerType": "Avantage The Corner",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
+        "parraineo"
+      ],
+      "domains": []
+    },
+    {
+      "merchant": "Musée Grévin",
+      "discount": "-29%*",
+      "offerType": "Bon d'achat",
+      "link": "https://www.boursobank.com/bon-plan/the-corner",
+      "source": "boursobank",
+      "sources": [
+        "parraineo",
         "detective-banque"
       ],
       "domains": []
     },
     {
       "merchant": "Natalys",
-      "discount": "Enfant",
-      "offerType": "-9%*",
+      "discount": "-9%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1645,8 +1647,8 @@
     },
     {
       "merchant": "Naturalia",
-      "discount": "-5%*",
-      "offerType": "Bon d'achat",
+      "discount": "Alimentaire",
+      "offerType": "-5%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1693,8 +1695,8 @@
     },
     {
       "merchant": "Nespresso",
-      "discount": "Alimentaire",
-      "offerType": "-8%*",
+      "discount": "-8%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1719,7 +1721,7 @@
     },
     {
       "merchant": "Nike",
-      "discount": "-7%*",
+      "discount": "De -6% à -10%*",
       "offerType": "Cashback",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1747,7 +1749,7 @@
     },
     {
       "merchant": "Océanopolis",
-      "discount": "-13% et -17%*",
+      "discount": "-11% et -14%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1760,7 +1762,7 @@
     },
     {
       "merchant": "Odalys",
-      "discount": "-8% à -10%*",
+      "discount": "-8% à -25%*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1783,6 +1785,19 @@
       ],
       "domains": [
         "okaidi.fr"
+      ]
+    },
+    {
+      "merchant": "Orchestra",
+      "discount": "-8%*",
+      "offerType": "Bon d'achat",
+      "link": "https://www.boursobank.com/bon-plan/the-corner",
+      "source": "boursobank",
+      "sources": [
+        "parraineo"
+      ],
+      "domains": [
+        "orchestra.fr"
       ]
     },
     {
@@ -1813,8 +1828,8 @@
     },
     {
       "merchant": "OZZAK",
-      "discount": "Jusqu'à -15%*",
-      "offerType": "Remise immédiate",
+      "discount": "Cinéma",
+      "offerType": "Jusqu'à -15%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1824,7 +1839,7 @@
     },
     {
       "merchant": "Parc Astérix",
-      "discount": "-16%*",
+      "discount": "-14%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1838,7 +1853,7 @@
     },
     {
       "merchant": "Parc de Branféré",
-      "discount": "De -17% à -23%*",
+      "discount": "-15 et -20%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1849,7 +1864,7 @@
     },
     {
       "merchant": "Parc Sainte Croix",
-      "discount": "-16% et -18%*",
+      "discount": "-17% et -19%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1860,7 +1875,7 @@
     },
     {
       "merchant": "Parc Spirou",
-      "discount": "-18%*",
+      "discount": "-10% et -11%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1871,7 +1886,7 @@
     },
     {
       "merchant": "Pathé",
-      "discount": "9,39€*",
+      "discount": "8,99€*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1894,6 +1909,19 @@
       "domains": []
     },
     {
+      "merchant": "Petit Bateau",
+      "discount": "-10%*",
+      "offerType": "Bon d'achat",
+      "link": "https://www.boursobank.com/bon-plan/the-corner",
+      "source": "boursobank",
+      "sources": [
+        "parraineo"
+      ],
+      "domains": [
+        "petit-bateau.fr"
+      ]
+    },
+    {
       "merchant": "Philips Hue",
       "discount": "-8%*",
       "offerType": "Cashback",
@@ -1909,7 +1937,7 @@
     },
     {
       "merchant": "Planète Sauvage",
-      "discount": "-17%*",
+      "discount": "-12% et -18%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1931,7 +1959,7 @@
     },
     {
       "merchant": "Primark",
-      "discount": "-10%*",
+      "discount": "-8%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -1945,8 +1973,8 @@
     },
     {
       "merchant": "Printemps",
-      "discount": "-6%*",
-      "offerType": "Bon d'achat",
+      "discount": "Mode et beauté",
+      "offerType": "-6%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1982,8 +2010,8 @@
     },
     {
       "merchant": "Puy du Fou",
-      "discount": "-4%*",
-      "offerType": "Remise immédiate",
+      "discount": "Parcs d'attractions",
+      "offerType": "-4%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -1993,8 +2021,8 @@
     },
     {
       "merchant": "Recyclivre",
-      "discount": "-8%*",
-      "offerType": "Bon d'achat",
+      "discount": "Loisirs",
+      "offerType": "-8%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2006,8 +2034,8 @@
     },
     {
       "merchant": "RED by SFR - Box",
-      "discount": "Jusqu'à -15%*",
-      "offerType": "Remise immédiate",
+      "discount": "Services et abonnements",
+      "offerType": "Jusqu'à -15%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2017,8 +2045,8 @@
     },
     {
       "merchant": "RED by SFR - Forfaits mobiles",
-      "discount": "Jusqu'à -15%*",
-      "offerType": "Remise immédiate",
+      "discount": "Services et abonnements",
+      "offerType": "Jusqu'à -15%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2052,8 +2080,8 @@
     },
     {
       "merchant": "Roblox",
-      "discount": "-6%*",
-      "offerType": "Bon d'achat",
+      "discount": "Loisirs",
+      "offerType": "-6%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2063,7 +2091,7 @@
     },
     {
       "merchant": "Safari de Peaugres",
-      "discount": "-21% et -22%*",
+      "discount": "-15%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2074,7 +2102,7 @@
     },
     {
       "merchant": "Samsung",
-      "discount": "Jusqu'à -40%*",
+      "discount": "Jusqu'à -30%*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2089,7 +2117,7 @@
     },
     {
       "merchant": "Samsung Gaming",
-      "discount": "Jusqu'à -30%*",
+      "discount": "Jusqu'à -44%*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2102,7 +2130,7 @@
     },
     {
       "merchant": "Samsung Maison",
-      "discount": "Jusqu'à -40%*",
+      "discount": "Jusqu'à -25%*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2115,7 +2143,7 @@
     },
     {
       "merchant": "Samsung Watch",
-      "discount": "Jusqu'à -30%*",
+      "discount": "-10%* minimum*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2128,7 +2156,7 @@
     },
     {
       "merchant": "Sarenza",
-      "discount": "-12%*",
+      "discount": "-8%*",
       "offerType": "Cashback",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2141,8 +2169,8 @@
     },
     {
       "merchant": "Selency",
-      "discount": "Maison",
-      "offerType": "-10%*",
+      "discount": "-10%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2154,8 +2182,8 @@
     },
     {
       "merchant": "Sephora",
-      "discount": "-8%*",
-      "offerType": "Bon d'achat",
+      "discount": "Mode et beauté",
+      "offerType": "-8%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2191,7 +2219,7 @@
     },
     {
       "merchant": "Siemens",
-      "discount": "Jusqu'à -25%*",
+      "discount": "Jusqu'à -30%**",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2205,8 +2233,8 @@
     },
     {
       "merchant": "Skiset",
-      "discount": "De -8% à -15%*",
-      "offerType": "Remise immédiate",
+      "discount": "Vacances",
+      "offerType": "De -8% à -15%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2245,8 +2273,8 @@
     },
     {
       "merchant": "Spotify",
-      "discount": "Loisirs",
-      "offerType": "-7%*",
+      "discount": "-7%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2299,7 +2327,7 @@
     },
     {
       "merchant": "Terra Botanica",
-      "discount": "-8% et -18%*",
+      "discount": "Jusqu'à -20%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2322,6 +2350,17 @@
       ]
     },
     {
+      "merchant": "Trackmania",
+      "discount": "The Corner",
+      "offerType": "Avantage The Corner",
+      "link": "https://www.boursobank.com/bon-plan/the-corner",
+      "source": "boursobank",
+      "sources": [
+        "parraineo"
+      ],
+      "domains": []
+    },
+    {
       "merchant": "Truffaut",
       "discount": "-10%*",
       "offerType": "Bon d'achat",
@@ -2336,8 +2375,8 @@
     },
     {
       "merchant": "Twitch",
-      "discount": "-6%*",
-      "offerType": "Bon d'achat",
+      "discount": "Loisirs",
+      "offerType": "-6%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2401,7 +2440,7 @@
     },
     {
       "merchant": "Upway",
-      "discount": "-7%*",
+      "discount": "-8%*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2414,8 +2453,8 @@
     },
     {
       "merchant": "Verisure",
-      "discount": "Maison",
-      "offerType": "-500€*",
+      "discount": "-500€*",
+      "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2427,7 +2466,7 @@
     },
     {
       "merchant": "Vertbaudet",
-      "discount": "-7%*",
+      "discount": "-8%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2441,7 +2480,7 @@
     },
     {
       "merchant": "VTF",
-      "discount": "-8% à -37%*",
+      "discount": "-8% à -10%*",
       "offerType": "Remise immédiate",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2454,7 +2493,7 @@
     },
     {
       "merchant": "Vulcania",
-      "discount": "-17% et -18%*",
+      "discount": "De -11 à -23%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2492,8 +2531,8 @@
     },
     {
       "merchant": "Wecandoo",
-      "discount": "-8%*",
-      "offerType": "Bon d'achat",
+      "discount": "Loisirs",
+      "offerType": "-8%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2503,8 +2542,8 @@
     },
     {
       "merchant": "Whirlpool",
-      "discount": "-11%*",
-      "offerType": "Cashback",
+      "discount": "High-Tech",
+      "offerType": "-11%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2516,8 +2555,8 @@
     },
     {
       "merchant": "Withings",
-      "discount": "-20%*",
-      "offerType": "Remise immédiate",
+      "discount": "Sport & Santé",
+      "offerType": "-20%*",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2541,7 +2580,7 @@
     },
     {
       "merchant": "Wow Safari Thoiry",
-      "discount": "-12% et -21%*",
+      "discount": "-8% et -10%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2593,8 +2632,8 @@
     },
     {
       "merchant": "Zalando Sport",
-      "discount": "Sport & Santé",
-      "offerType": "-8%*",
+      "discount": "-8%*",
+      "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
@@ -2617,7 +2656,7 @@
     },
     {
       "merchant": "Zoo de la flèche",
-      "discount": "-14% et -15%*",
+      "discount": "-14% et -17%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
@@ -2629,7 +2668,7 @@
     },
     {
       "merchant": "ZooParc de Beauval",
-      "discount": "-11%*",
+      "discount": "-12%*",
       "offerType": "Bon d'achat",
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
