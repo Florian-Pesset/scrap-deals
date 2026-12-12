@@ -81,7 +81,8 @@
       "link": "https://www.boursobank.com/bon-plan/the-corner",
       "source": "boursobank",
       "sources": [
-        "parraineo"
+        "parraineo",
+        "boursobank-officiel"
       ],
       "domains": [
         "alpiq.com"
@@ -182,7 +183,8 @@
       "source": "boursobank",
       "sources": [
         "parraineo",
-        "detective-banque"
+        "detective-banque",
+        "boursobank-officiel"
       ],
       "domains": [
         "auchan.fr"
